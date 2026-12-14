@@ -119,6 +119,8 @@ On the left is the PDF with every detected field outlined. On the right, one row
 
 ### 3. Mapping a field
 
+See [Jinja and text styles in PDF Forms](docs/jinja.md) for one digit per box, Arabic and English text, font settings, and when to use CSS.
+
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/2773d5a8-2274-47d1-92ee-718f380c2651" />
 
 Each field has a **value type**:
