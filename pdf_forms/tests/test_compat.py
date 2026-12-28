@@ -72,3 +72,8 @@ class TestGetPrintDocument(FrappeTestCase):
 		frappe.set_user(RESTRICTED)
 		with self.assertRaises(frappe.PermissionError):
 			get_print_document(self.todo.as_dict())
+
+	def test_from_json_checks_read_permission(self):
+		frappe.set_user(RESTRICTED)
+		with self.assertRaises(frappe.PermissionError):
+			get_print_document(self.todo.as_json())
