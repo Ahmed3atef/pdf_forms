@@ -23,6 +23,7 @@ MODULES = (
 	"pdf_forms.tests.test_images",
 	"pdf_forms.tests.test_api_sanity",
 	"pdf_forms.tests.test_compat",
+	"pdf_forms.tests.test_prompt_data",
 )
 
 

@@ -5,9 +5,9 @@
 import inspect
 
 import frappe
-from frappe.tests.utils import FrappeTestCase
 from frappe.utils.print_format import download_pdf as frappe_download_pdf
 
+from pdf_forms.tests.utils import FrappeTestCase
 from pdf_forms.utils.compat import frappe_download_pdf_kwargs, get_print_document
 
 RESTRICTED = "pdf-forms-compat-restricted@example.com"
